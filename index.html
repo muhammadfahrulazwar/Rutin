@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F7F7F9" />
+    <meta name="description" content="rutin. — Bangun ritme harianmu. Habit tracker modern, tenang, dan bebas rasa bersalah." />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon-coral.svg" />
+    <title>rutin. — Bangun ritme harianmu.</title>
+  </head>
+  <body>
+    <style>
+.launch-screen {
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: #fff6e9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font: 500 15px 'Plus Jakarta Sans', sans-serif;
+  color: #656570;
+}
+.launch-screen[data-icon="light"] {
+  background: #111;
+  color: #ccc;
+  --launch-ink: white;
+}
+.launch-screen[data-icon="light"] i { background: #38383f }
+.launch-screen[data-icon="dark"] { background: white }
+.launch-screen img {
+  border-radius: 24%;
+  box-shadow: 0 12px 26px #0000000c;
+  margin-bottom: 18px;
+}
+.launch-screen strong {
+  font-size: 46px;
+  letter-spacing: -.055em;
+  line-height: 1.2;
+  color: var(--launch-ink, #111);
+  margin-bottom: 8px;
+}
+.launch-screen span { color: #ff5a36 }
+.launch-screen i {
+  position: absolute;
+  bottom: 12%;
+  width: 100px;
+  height: 4px;
+  background: #e4e4ea;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.launch-screen i::after {
+  content: '';
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: #ff5a36;
+  border-radius: inherit;
+  animation: loading-slide .75s ease-in-out infinite alternate;
+}
+@keyframes loading-slide { to { transform: translateX(122%) } }
+@media (prefers-reduced-motion: reduce) {
+  .launch-screen i::after { animation: none; width: 100% }
+}
+    </style>
+    <template id="web-splash">
+      <div class="launch-screen" role="status" aria-label="Memuat rutin">
+        <img width="84" height="84" alt="" />
+        <strong>rutin<span>.</span></strong>
+        Bangun ritme harianmu.
+        <i aria-hidden="true"></i>
+      </div>
+    </template>
+    <script>
+      (() => {
+        try {
+          document.documentElement.dataset.theme = localStorage.getItem('rutin-theme') === 'dark' ? 'dark' : 'light';
+        } catch {}
+        const template = document.getElementById('web-splash');
+        if (window.Rutin) {
+          template.remove();
+          document.querySelector('meta[name="theme-color"]').content =
+            document.documentElement.dataset.theme === 'dark' ? '#111113' : '#F7F7F9';
+          return;
+        }
+        const splash = template.content.firstElementChild;
+        template.replaceWith(splash);
+        const icons = ['coral', 'light', 'dark'];
+        let index = 0;
+        try {
+          const fixed = icons.indexOf(localStorage.getItem('rutin-splash'));
+          const last = icons.indexOf(localStorage.getItem('rutin-launch'));
+          index = fixed >= 0 ? fixed : last < 0 ? Math.floor(Math.random() * 3)
+            : (last + 1 + Math.floor(Math.random() * 2)) % 3;
+          localStorage.setItem('rutin-launch', icons[index]);
+        } catch {
+          // Storage may be disabled in a private browser.
+        }
+        splash.dataset.icon = icons[index];
+        splash.querySelector('img').src = '/icons/icon-' + icons[index] + '.svg';
+        document.querySelector('meta[name="theme-color"]').content = getComputedStyle(splash).backgroundColor;
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

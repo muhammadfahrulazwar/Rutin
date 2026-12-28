@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:background="@drawable/today_bg" android:padding="12dp">
+    <TextView android:id="@+id/heading" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#222226" android:textSize="15sp" android:text="rutin. · Hari Ini" android:textStyle="bold"/>
+    <LinearLayout android:id="@+id/line0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical">
+        <ImageView android:id="@+id/mark0" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="7dp" android:src="@drawable/widget_done"/>
+        <TextView android:id="@+id/label0" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#222226" android:textSize="13sp" android:text="Minum Air 2L" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/line1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical">
+        <ImageView android:id="@+id/mark1" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="7dp" android:src="@drawable/widget_empty"/>
+        <TextView android:id="@+id/label1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#222226" android:textSize="13sp" android:text="Baca 15 Menit" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/line2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:visibility="gone">
+        <ImageView android:id="@+id/mark2" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="7dp" android:src="@drawable/widget_empty"/>
+        <TextView android:id="@+id/label2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#222226" android:textSize="13sp" android:text="Baca 15 Menit" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/line3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:visibility="gone">
+        <ImageView android:id="@+id/mark3" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginEnd="7dp" android:src="@drawable/widget_empty"/>
+        <TextView android:id="@+id/label3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#222226" android:textSize="13sp" android:text="Baca 15 Menit" />
+    </LinearLayout>
+</LinearLayout>

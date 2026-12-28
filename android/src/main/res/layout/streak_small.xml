@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical"
+    android:background="@drawable/streak_bg" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/count" android:layout_width="0dp" android:layout_height="32dp"
+        android:includeFontPadding="false" android:singleLine="true" android:ellipsize="end"
+        android:textColor="#FFFFFF" android:textSize="22sp" android:text="1 Hari" android:textStyle="bold" android:layout_weight="1" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="22sp" android:autoSizeStepGranularity="1sp"/>
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/widget_flame" android:contentDescription="Streak"/>
+    </LinearLayout>
+</LinearLayout>

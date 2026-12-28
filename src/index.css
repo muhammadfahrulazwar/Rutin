@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+@theme inline {
+  --color-rutin-ink: var(--rutin-ink);
+  --color-rutin-surface: var(--rutin-surface);
+  --color-rutin-canvas: var(--rutin-canvas);
+  --color-rutin-surface-subtle: var(--rutin-surface-subtle);
+  --color-rutin-hairline: var(--rutin-hairline);
+  --color-rutin-body: var(--rutin-body);
+  --color-rutin-muted: var(--rutin-muted);
+  --color-rutin-outline: var(--rutin-outline);
+  --color-rutin-rest: var(--rutin-rest);
+  --color-rutin-gold: var(--rutin-gold);
+  --color-rutin-peach: var(--rutin-peach);
+  --color-rutin-aqua: var(--rutin-aqua);
+  --color-rutin-amber: var(--rutin-amber);
+  --color-rutin-teal: var(--rutin-teal);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --rutin-canvas: #111113;
+  --rutin-surface: #1e1e22;
+  --rutin-surface-subtle: #2b2b31;
+  --rutin-hairline: #38383f;
+  --rutin-ink: #fafafa;
+  --rutin-body: #dedee4;
+  --rutin-muted: #b0b0bd;
+  --rutin-outline: #72727d;
+  --rutin-rest: #30291e;
+  --rutin-gold: #392e1b;
+  --rutin-peach: #40251f;
+  --rutin-aqua: #123633;
+  --rutin-amber: #ffd16a;
+  --rutin-teal: #62ded1;
+}
+html[data-theme="dark"] [class~="bg-[#111111]"] {
+  background-color: #45454f;
+}
+
+:root {
+  --rutin-outline: #D1D1D6;
+  --rutin-rest: #FFFDF8;
+  --rutin-gold: #FFF8E6;
+  --rutin-peach: #FFF0EC;
+  --rutin-aqua: #EAF9F7;
+  --rutin-amber: #B47D00;
+  --rutin-teal: #138A7F;
+  --rutin-canvas: #F7F7F9;
+  --rutin-surface: #FFFFFF;
+  --rutin-surface-subtle: #F2F2F7;
+  --rutin-hairline: #E5E5EA;
+  --rutin-ink: #111111;
+  --rutin-body: #3A3A3C;
+  --rutin-muted: #8E8E93;
+  --rutin-primary: #FF5A36;
+  --rutin-primary-active: #E04422;
+  --rutin-mint: #2EC4B6;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --shadow-card: 0 1px 2px rgba(17, 17, 17, 0.03), 0 4px 12px rgba(17, 17, 17, 0.04);
+  --shadow-fab: 0 6px 18px rgba(255, 90, 54, 0.28);
+  --shadow-sheet: 0 -4px 24px rgba(17, 17, 17, 0.12);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--rutin-canvas);
+    color: var(--rutin-body);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-fab {
+  box-shadow: var(--shadow-fab);
+}
+
+.shadow-sheet {
+  box-shadow: var(--shadow-sheet);
+}
+
+.pt-safe {
+  padding-top: max(var(--safe-top), 12px);
+}
+
+.pb-safe {
+  padding-bottom: max(var(--safe-bottom), 10px);
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background-color: var(--rutin-canvas);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
