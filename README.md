@@ -1,51 +1,98 @@
-# rutin.
+<p align="center">
+  <a href="https://muhammadfahrulazwar.github.io/Rutin/">
+    <img src="screenshots/readme-banner.jpg" alt="rutin. — Bangun ritme harianmu. Pelacak kebiasaan untuk Android." width="100%">
+  </a>
+</p>
 
-**Bangun ritme harianmu.** Rutin adalah aplikasi Android berbahasa Indonesia untuk menyusun jadwal, fokus pada satu kegiatan, dan memantau perkembangan kebiasaan. Aplikasi bisa dipakai offline tanpa akun.
+<h1 align="center">rutin.</h1>
 
-[Website Rutin](https://muhammadfahrulazwar.github.io/Rutin/) · [Unduh APK v1.0.10](https://github.com/muhammadfahrulazwar/Rutin/releases/download/v1.0.10/Rutin-1.0.10-debug.apk) · [Catatan rilis](https://github.com/muhammadfahrulazwar/Rutin/releases/tag/v1.0.10)
+<p align="center">
+  Susun kebiasaan, fokus pada satu kegiatan, dan pantau progres harianmu.<br>
+  Gratis, berbahasa Indonesia, dan bisa langsung dipakai offline tanpa akun.
+</p>
 
-<img src="website/assets/02-hari-ini.png" alt="Halaman Hari Ini di Rutin" width="210"> <img src="website/assets/03-timeline.png" alt="Timeline kebiasaan harian" width="210"> <img src="website/assets/05-statistik.png" alt="Kalender dan skor konsistensi" width="210">
+<p align="center">
+  <a href="https://github.com/muhammadfahrulazwar/Rutin/releases/latest"><img src="https://img.shields.io/github/v/release/muhammadfahrulazwar/Rutin?label=rilis&color=ed5735" alt="Rilis terbaru"></a>
+  <a href="#instal-di-android"><img src="https://img.shields.io/badge/Android-8.0%2B-1d7666" alt="Android 8.0 ke atas"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-Apache%202.0-555" alt="Lisensi Apache 2.0"></a>
+</p>
 
-## Fitur
+<p align="center">
+  <a href="https://muhammadfahrulazwar.github.io/Rutin/">Website</a> ·
+  <a href="https://github.com/muhammadfahrulazwar/Rutin/releases/latest">Unduh APK</a> ·
+  <a href="#tampilan-aplikasi">Lihat fitur</a> ·
+  <a href="#pengembangan">Pengembangan</a>
+</p>
 
-- Catat kebiasaan dan lihat jadwal harian atau mingguan di Timeline.
-- Jalankan timer Sesi Fokus dengan Hujan Pelan, Kafe Tenang, White Noise, atau mode hening.
-- Lihat streak, statistik, dan perjalanan menuju 60 repetisi. Bagikan rekap sebagai gambar.
-- Pasang widget Streak atau Hari Ini, dan atur pengingat harian di Android.
-- Pilih tema terang atau gelap serta ikon coral, putih, hitam, atau acak.
+## Tampilan aplikasi
+
+| Hari Ini | Timeline | Sesi Fokus | Statistik |
+| :---: | :---: | :---: | :---: |
+| <img src="website/assets/02-hari-ini.png" alt="Daftar kebiasaan di halaman Hari Ini" width="180"> | <img src="website/assets/03-timeline.png" alt="Jadwal kebiasaan dan waktu luang di Timeline" width="180"> | <img src="website/assets/04-sesi-fokus.png" alt="Timer dengan pilihan suara fokus" width="180"> | <img src="website/assets/05-statistik.png" alt="Skor konsistensi dan kalender kebiasaan" width="180"> |
+| Centang kebiasaan dan lihat progres hari ini. | Lihat jadwal dan waktu luang dalam tampilan harian atau mingguan. | Atur timer dan pilih musik orisinal atau mode hening. | Pantau konsistensi, streak, dan perjalanan menuju 60 repetisi. |
+
+### Jadikan rutinitas milikmu
+
+- Buat kebiasaan dengan ikon, warna, frekuensi, dan waktu pilihanmu. [Lihat form Habit Baru](screenshots/07-habit-baru.png)
+- Pasang widget **Streak** atau **Hari Ini** di layar utama dan atur jam pengingat harian. [Lihat tampilan widget](screenshots/widget-size-preview.png)
+- Pilih tema terang atau gelap serta ikon aplikasi coral, putih, hitam, atau acak. [Lihat pengaturan](screenshots/tema-109.png)
+- Catat hari istirahat dan bagikan rekap mingguan sebagai gambar.
+
+[Tonton video pengenalan 15 detik](https://muhammadfahrulazwar.github.io/Rutin/assets/Rutin-Landscape.mp4) · [Lihat poster promosi](promo-v3/)
 
 ## Instal di Android
 
-1. Unduh APK dari halaman rilis. Build uji coba ini mendukung Android 8.0 ke atas.
-2. Buka APK di HP dan izinkan instalasi dari sumber unduhan jika diminta.
-3. Jika sudah memakai build sebelumnya dengan tanda tangan yang sama, instal langsung sebagai pembaruan agar progres lokal tetap tersimpan.
+1. Unduh file **APK** dari bagian **Assets** di [rilis terbaru](https://github.com/muhammadfahrulazwar/Rutin/releases/latest).
+2. Buka file di HP dan ikuti petunjuk instalasi. Android mungkin meminta izin memasang aplikasi dari sumber unduhan.
+3. Jika kamu memperbarui versi Rutin dengan tanda tangan yang sama, pasang APK langsung di atas versi lama agar progres tetap tersimpan.
 
-Data disimpan di perangkat. Android Auto Backup dapat mencadangkan progres jika pencadangan diaktifkan di pengaturan HP. Waktu pencadangan dan pemulihan ditentukan oleh Android.
+APK yang tersedia adalah build uji coba untuk **Android 8.0 atau lebih baru**.
+
+### Data, offline, dan pencadangan
+
+Progres disimpan di HP. Jadwal, timer, musik fokus, dan statistik tetap bisa dipakai tanpa internet. Jika pencadangan Android aktif, sistem dapat mencadangkan progres dan memulihkannya saat instalasi ulang atau pindah HP. Waktu pencadangan bergantung pada Android, sehingga perubahan terbaru mungkin belum ikut tersimpan.
 
 ## Pengembangan
 
-Aplikasi memakai React, TypeScript, Vite, Tailwind CSS, dan Dexie. Proyek Android membungkus hasil build dalam WebView dan menyediakan widget, notifikasi, pencadangan, serta menu berbagi Android.
+| Bagian | Teknologi | Lokasi |
+| --- | --- | --- |
+| Aplikasi | React, TypeScript, Vite, Tailwind CSS | [src/](src/) |
+| Penyimpanan lokal | Dexie dan IndexedDB | [src/db/](src/db/) |
+| Integrasi Android | Java, Gradle, Android WebView | [android/](android/) |
+| Website promosi | HTML, CSS, JavaScript | [website/](website/) |
+
+### Jalankan aplikasi di browser
 
 ~~~sh
 npm ci
 npm run dev
-npm test
-npm run build
 ~~~
 
-Untuk membangun APK uji coba, siapkan JDK 17 dan Android SDK Platform serta Build Tools 36. Jalankan dari direktori repo setelah build web selesai.
+Jalankan `npm test` untuk menjalankan tes dan `npm run build` untuk membuat hasil build di `dist/`.
+
+### Bangun APK uji coba
+
+Siapkan JDK 17 dan Android SDK Platform serta Build Tools 36. Setelah menjalankan `npm run build` dari root repo, jalankan Gradle Wrapper di direktori `android/`.
 
 ~~~sh
 cd android
 ./gradlew assembleDebug
 ~~~
 
-Di Windows, gunakan `gradlew.bat assembleDebug`. Hasilnya ada di `android/build/outputs/apk/debug/`. APK yang ditandatangani dengan debug key dari komputer lain memerlukan tanda tangan yang sama agar bisa dipasang di atas versi yang sudah terinstal.
+Di Windows, gunakan `.\gradlew.bat assembleDebug`. APK ada di `android/build/outputs/apk/debug/`. Android memerlukan tanda tangan yang sama untuk pemasangan sebagai pembaruan.
 
-Website promosi ada di `website/`. GitHub Actions menerbitkan direktori ini ke GitHub Pages saat ada perubahan di `main`.
+### Pratinjau website
 
 ~~~sh
 python -m http.server 4188 --directory website
 ~~~
 
-[Poster promosi](promo-v3/) · [Video promosi](https://muhammadfahrulazwar.github.io/Rutin/assets/Rutin-Landscape.mp4) · [Laporkan masalah](https://github.com/muhammadfahrulazwar/Rutin/issues/new)
+Buka [localhost:4188](http://localhost:4188/). GitHub Actions memublikasikan perubahan dalam `website/` dari branch `main`. [Workflow GitHub Pages](.github/workflows/pages.yml)
+
+## Masukan
+
+Kalau menemukan bug, sertakan versi Rutin, model HP, versi Android, dan langkah untuk memunculkannya. [Buka issue di GitHub](https://github.com/muhammadfahrulazwar/Rutin/issues/new)
+
+## Lisensi
+
+Kode Rutin tersedia dengan lisensi Apache License 2.0. Komponen pihak ketiga mengikuti lisensinya masing-masing. [Baca file LICENSE](LICENSE)
